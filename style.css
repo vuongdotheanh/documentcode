@@ -1,0 +1,250 @@
+/* Thiết lập chung */
+:root {
+    --primary-color: #1976D2; 
+    --secondary-color: #424242; 
+    --background-color: #E3F2FD; 
+    --text-color: #333333; 
+    --card-bg: #ffffff;
+    --nav-bg: #1565C0; 
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-deep: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* --- Navigation Bar --- */
+nav {
+    background-color: var(--nav-bg); 
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #FFFFFF; 
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active-link { 
+    background-color: #0D47A1; 
+    transform: translateY(-1px);
+}
+
+/* --- Quản lý Trang --- */
+.page {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 12px;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-light);
+}
+
+.hidden { display: none !important; }
+.active { display: block !important; }
+
+/* --- Trang Chủ (Hero) --- */
+.hero {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    color: var(--primary-color);
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    color: var(--secondary-color);
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-top: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0D47A1;
+    transform: translateY(-3px);
+}
+
+/* --- Trang Tài Liệu --- */
+#tai-lieu h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--secondary-color);
+    font-style: italic;
+}
+
+.tai-lieu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.tai-lieu-item {
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.tai-lieu-item:hover {
+    box-shadow: var(--shadow-deep);
+    transform: translateY(-5px);
+}
+
+.tai-lieu-item h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.4em;
+    display: flex;
+    align-items: center;
+}
+
+.tai-lieu-item h3 i {
+    margin-right: 10px;
+    font-size: 1.2em;
+    color: var(--nav-bg);
+}
+
+.tai-lieu-item p {
+    margin-bottom: 20px;
+    color: #555;
+    min-height: 40px; 
+}
+
+/* Nút Tải về */
+.tai-lieu-item a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px 15px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.tai-lieu-item a:hover {
+    background-color: #0D47A1;
+}
+
+/* --- Trang Liên Hệ --- */
+#lien-he h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#contact-form button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Thông báo Form */
+.hidden-msg {
+    display: none;
+}
+
+#form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 5px;
+    color: #155724; 
+    background-color: #d4edda; 
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--secondary-color);
+    color: white;
+    margin-top: 30px;
+    font-size: 0.9em;
+}

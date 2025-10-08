@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài liệu Lập trình Web - Miễn phí</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TÀI LIỆU MỞ 📘</div>
+        <ul class="nav-links">
+            <li><a href="#trang-chu" data-page="home">Trang Chủ</a></li>
+            <li><a href="#tai-lieu" data-page="docs">Tài Liệu</a></li>
+            <li><a href="#lien-he" data-page="contact">Liên Hệ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="trang-chu" class="page active">
+            <header class="hero">
+                <h1>Chào mừng đến với Nền tảng Học Web Miễn phí! 🚀</h1>
+                <p>Nền tảng cung cấp kiến thức HTML, CSS, JavaScript đầy đủ nhất. Bắt đầu hành trình lập trình của bạn ngay hôm nay!</p>
+                <a href="#tai-lieu" class="btn-primary" data-page="docs">Khám phá Tài liệu ngay!</a>
+            </header>
+        </section>
+
+        <section id="tai-lieu" class="page hidden">
+            <h2>Chủ đề và Tài liệu Miễn phí</h2>
+            <p class="section-description">Tất cả tài liệu đều miễn phí và có thể tải về dễ dàng.</p>
+            <div class="tai-lieu-list">
+                </div>
+        </section>
+
+        <section id="lien-he" class="page hidden">
+            <h2>Góp ý & Liên hệ</h2>
+            <p>Chúng tôi luôn hoan nghênh mọi đóng góp, phản hồi và tài liệu bổ sung.</p>
+            <form id="contact-form">
+                <input type="text" placeholder="Tên của bạn" required>
+                <input type="email" placeholder="Email của bạn" required>
+                <textarea placeholder="Nội dung góp ý..." rows="4" required></textarea>
+                <button type="submit">Gửi Góp ý</button>
+            </form>
+            <p id="form-message" class="hidden-msg"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Dự án Tài liệu Mở. Thiết kế Frontend với HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
